@@ -1,0 +1,102 @@
+﻿@model DataAccessLayer.DAL.Model.EmployeeDto
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+<style>
+    .card {
+        transition: all 0.3s ease;
+    }
+
+        .card:hover {
+            transform: translateY(-3px);
+        }
+
+    .form-control {
+        border-radius: 10px;
+    }
+
+    .btn-primary {
+        background: linear-gradient(135deg, #0d6efd, #4f46e5);
+        border: none;
+    }
+
+        .btn-primary:hover {
+            background: linear-gradient(135deg, #0b5ed7, #4338ca);
+        }
+</style>
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+
+            <div class="card border-0 shadow-lg rounded-4">
+                <div class="card-body p-5">
+                    <div class="text-center mb-4">
+                        <h2 class="fw-bold">Employee Registration</h2>
+                        <p class="text-muted">Enter employee details below</p>
+                    </div>
+                    <form asp-action="AddEmployee" method="post">
+                        <div class="mb-4">
+                            <label asp-for="EmpName" class="form-label fw-semibold">
+                                Employee Name
+                            </label>
+                            <div class="input-group">
+                                <span class="input-group-text">
+                                    <i class="bi bi-person"></i>
+                                </span>
+                                <input asp-for="EmpName"
+                                       class="form-control form-control-lg"
+                                       placeholder="Enter employee name" />
+                            </div>
+                            <span asp-validation-for="EmpName" class="text-danger small"></span>
+                        </div>
+
+                        <div class="mb-4">
+                            <label asp-for="Email" class="form-label fw-semibold">
+                                Email Address
+                            </label>
+                            <div class="input-group">
+                                <span class="input-group-text">
+                                    <i class="bi bi-envelope"></i>
+                                </span>
+                                <input asp-for="Email"
+                                       type="email"
+                                       class="form-control form-control-lg"
+                                       placeholder="Enter email address" />
+                            </div>
+                            <span asp-validation-for="Email" class="text-danger small"></span>
+                        </div>
+
+                        <div class="mb-4">
+                            <label asp-for="Mobile" class="form-label fw-semibold">
+                                Mobile Number
+                            </label>
+                            <div class="input-group">
+                                <span class="input-group-text">
+                                    <i class="bi bi-telephone"></i>
+                                </span>
+                                <input asp-for="Mobile"
+                                       class="form-control form-control-lg"
+                                       placeholder="Enter mobile number" />
+                            </div>
+                            <span asp-validation-for="Mobile" class="text-danger small"></span>
+                        </div>
+
+                        <div class="d-grid">
+                            <button type="submit"
+                                    class="btn btn-primary btn-lg rounded-3">
+                                Save Employee
+                            </button>
+                            <a asp-action="GetEmployeeList" asp-controller="EmployeeManagment">Back To List</a>
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
