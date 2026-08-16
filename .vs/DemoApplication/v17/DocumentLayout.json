@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DemoApp\\DemoApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3CC6E09F-094B-4857-8084-1135A8A07191}|DemoApplication\\DemoApplication.csproj|d:\\demoapp\\demoapplication\\demoapplication\\views\\employeemanagment\\getemployeelist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3CC6E09F-094B-4857-8084-1135A8A07191}|DemoApplication\\DemoApplication.csproj|solutionrelative:demoapplication\\views\\employeemanagment\\getemployeelist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CC6E09F-094B-4857-8084-1135A8A07191}|DemoApplication\\DemoApplication.csproj|d:\\demoapp\\demoapplication\\demoapplication\\controllers\\employeemanagmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CC6E09F-094B-4857-8084-1135A8A07191}|DemoApplication\\DemoApplication.csproj|solutionrelative:demoapplication\\controllers\\employeemanagmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CC6E09F-094B-4857-8084-1135A8A07191}|DemoApplication\\DemoApplication.csproj|d:\\demoapp\\demoapplication\\demoapplication\\views\\employeemanagment\\editemployeebyid.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3CC6E09F-094B-4857-8084-1135A8A07191}|DemoApplication\\DemoApplication.csproj|solutionrelative:demoapplication\\views\\employeemanagment\\editemployeebyid.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E6F482A-302E-466F-BBE4-A3C09E80FE8C}|DataAccessLayer\\DataAccessLayer.csproj|d:\\demoapp\\demoapplication\\dataaccesslayer\\area\\cginfintyemployeemanagment\\repository\\employeereposotory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E6F482A-302E-466F-BBE4-A3C09E80FE8C}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\area\\cginfintyemployeemanagment\\repository\\employeereposotory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EditEmployeeById.cshtml",
+              "DocumentMoniker": "D:\\DemoApp\\DemoApplication\\DemoApplication\\Views\\EmployeeManagment\\EditEmployeeById.cshtml",
+              "RelativeDocumentMoniker": "DemoApplication\\Views\\EmployeeManagment\\EditEmployeeById.cshtml",
+              "ToolTip": "D:\\DemoApp\\DemoApplication\\DemoApplication\\Views\\EmployeeManagment\\EditEmployeeById.cshtml",
+              "RelativeToolTip": "DemoApplication\\Views\\EmployeeManagment\\EditEmployeeById.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-24T06:54:45.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeReposotory.cs",
+              "DocumentMoniker": "D:\\DemoApp\\DemoApplication\\DataAccessLayer\\Area\\CGInfintyEmployeeManagment\\Repository\\EmployeeReposotory.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Area\\CGInfintyEmployeeManagment\\Repository\\EmployeeReposotory.cs",
+              "ToolTip": "D:\\DemoApp\\DemoApplication\\DataAccessLayer\\Area\\CGInfintyEmployeeManagment\\Repository\\EmployeeReposotory.cs",
+              "RelativeToolTip": "DataAccessLayer\\Area\\CGInfintyEmployeeManagment\\Repository\\EmployeeReposotory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T09:40:35.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeManagmentController.cs",
+              "DocumentMoniker": "D:\\DemoApp\\DemoApplication\\DemoApplication\\Controllers\\EmployeeManagmentController.cs",
+              "RelativeDocumentMoniker": "DemoApplication\\Controllers\\EmployeeManagmentController.cs",
+              "ToolTip": "D:\\DemoApp\\DemoApplication\\DemoApplication\\Controllers\\EmployeeManagmentController.cs",
+              "RelativeToolTip": "DemoApplication\\Controllers\\EmployeeManagmentController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwBMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T06:24:28.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GetEmployeeList.cshtml",
+              "DocumentMoniker": "D:\\DemoApp\\DemoApplication\\DemoApplication\\Views\\EmployeeManagment\\GetEmployeeList.cshtml",
+              "RelativeDocumentMoniker": "DemoApplication\\Views\\EmployeeManagment\\GetEmployeeList.cshtml",
+              "ToolTip": "D:\\DemoApp\\DemoApplication\\DemoApplication\\Views\\EmployeeManagment\\GetEmployeeList.cshtml",
+              "RelativeToolTip": "DemoApplication\\Views\\EmployeeManagment\\GetEmployeeList.cshtml",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAkwDYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-20T07:42:34.731Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
