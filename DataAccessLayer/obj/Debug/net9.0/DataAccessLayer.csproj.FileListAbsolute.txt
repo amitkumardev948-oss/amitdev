@@ -1,0 +1,12 @@
+D:\DemoApp\DemoApplication\DataAccessLayer\bin\Debug\net9.0\DataAccessLayer.deps.json
+D:\DemoApp\DemoApplication\DataAccessLayer\bin\Debug\net9.0\DataAccessLayer.dll
+D:\DemoApp\DemoApplication\DataAccessLayer\bin\Debug\net9.0\DataAccessLayer.pdb
+D:\DemoApp\DemoApplication\DataAccessLayer\obj\Debug\net9.0\DataAccessLayer.csproj.AssemblyReference.cache
+D:\DemoApp\DemoApplication\DataAccessLayer\obj\Debug\net9.0\DataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\DemoApp\DemoApplication\DataAccessLayer\obj\Debug\net9.0\DataAccessLayer.AssemblyInfoInputs.cache
+D:\DemoApp\DemoApplication\DataAccessLayer\obj\Debug\net9.0\DataAccessLayer.AssemblyInfo.cs
+D:\DemoApp\DemoApplication\DataAccessLayer\obj\Debug\net9.0\DataAccessLayer.csproj.CoreCompileInputs.cache
+D:\DemoApp\DemoApplication\DataAccessLayer\obj\Debug\net9.0\DataAccessLayer.dll
+D:\DemoApp\DemoApplication\DataAccessLayer\obj\Debug\net9.0\refint\DataAccessLayer.dll
+D:\DemoApp\DemoApplication\DataAccessLayer\obj\Debug\net9.0\DataAccessLayer.pdb
+D:\DemoApp\DemoApplication\DataAccessLayer\obj\Debug\net9.0\ref\DataAccessLayer.dll
